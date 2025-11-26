@@ -1,0 +1,6 @@
+package CollectionImplementation;
+
+public interface Iterator<E> {
+	E next();
+	boolean hasNext();
+}
